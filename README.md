@@ -1,16 +1,23 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.svg" alt="Rahul Dewasi — building useful software, from AI experiments to web apps" width="100%" />
+</p>
 
-<!--
-**rdxrahul12/rdxrahul12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">Hi, I'm Rahul 👋</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  I build full-stack web applications and explore practical AI projects.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- **[AI Virtual Assistant](https://github.com/rdxrahul12/AI-Virtual-Assistant)** — A full-stack assistant with text and voice interaction, user accounts, and saved preferences.
+- **[MediSum AI](https://github.com/rdxrahul12/MediSum)** — A medical-report summarizer designed to run locally with Ollama and Qwen2.5.
+- **[DSAverse](https://github.com/rdxrahul12/DSAverse)** — An interactive playground for learning data structures and algorithms.
+
+## Tools I've used
+
+React · Node.js · Express · MongoDB · Python · Flask · Ollama
+
+---
+
+[Browse my repositories](https://github.com/rdxrahul12?tab=repositories)
