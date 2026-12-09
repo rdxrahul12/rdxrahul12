@@ -14,40 +14,23 @@
 
 ## Open-source work
 
-My profile highlights contributions to upstream community projects, with the change and review status shown directly.
+**Merged pull requests only.** Pending and open work is not listed here. The star count is the current count of the repository.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/ashlesh-t/cognirepo/pull/321">cognirepo · #321</a></strong> · Merged<br/>
-      Made the metrics command fail clearly when its optional Prometheus dependency is missing.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/corvus-gateway/corvus/pull/424">Corvus · #424</a></strong> · Merged<br/>
-      Added tested sorting to the users table, including stable handling for missing values.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/nyvexis1/temporize/pull/20">Temporize · #20</a></strong> · Merged<br/>
-      Added React hook tests for animation-frame throttling, callback updates, and unmount cleanup.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/python-poetry/poetry/pull/11305">Poetry · #11305</a></strong> · Open<br/>
-      Fixed Windows path handling for a trailing separator in `publish --build --dist-dir`.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/heygen-com/hyperframes/pull/9252">HyperFrames · #9252</a></strong> · Open<br/>
-      Short-circuited non-overlapping text pairs in the layout audit to reduce unnecessary style checks.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/reticlehq/reticle/pull/2615">Reticle · #2615</a></strong> · Open<br/>
-      Improved a screenshot-limit error so it tells users what action to take next.
-    </td>
-  </tr>
-</table>
+| Repository | Stars | Merged PR | What landed |
+| --- | ---: | --- | --- |
+| [nextcloud/server](https://github.com/nextcloud/server) | 37.8k | [#67462](https://github.com/nextcloud/server/pull/67462) | Sharing avatar URLs now encode the user id, so ids with special characters load the right avatar. |
+| [reticlehq/reticle](https://github.com/reticlehq/reticle) | 1.4k | [#2591](https://github.com/reticlehq/reticle/pull/2591) | A pinned dev-script port now outranks a lone unrelated listener. |
+| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 68 | [#424](https://github.com/corvus-gateway/corvus/pull/424) | Added tested sorting to the users table, with stable handling for missing values. |
+| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 68 | [#423](https://github.com/corvus-gateway/corvus/pull/423) | Added unit tests for `mapServerErrors`. |
+| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 68 | [#420](https://github.com/corvus-gateway/corvus/pull/420) | Extracted formatter helpers and added unit tests for them. |
+| [OysteinAmundsen/toolbox](https://github.com/OysteinAmundsen/toolbox) | 55 | [#907](https://github.com/OysteinAmundsen/toolbox/pull/907) | Removed stale `useGridEvent` references from the docs. |
+| [lloydrichards/stack-effect](https://github.com/lloydrichards/stack-effect) | 40 | [#510](https://github.com/lloydrichards/stack-effect/pull/510) | Removed an unreachable abort retry and an unused alias in the CLI. |
+| [nyvexis1/temporize](https://github.com/nyvexis1/temporize) | 20 | [#20](https://github.com/nyvexis1/temporize/pull/20) | Added React hook tests for animation-frame throttling, callback updates, and unmount cleanup. |
+| [ashlesh-t/cognirepo](https://github.com/ashlesh-t/cognirepo) | 17 | [#321](https://github.com/ashlesh-t/cognirepo/pull/321) | Made the metrics command fail clearly when its optional Prometheus dependency is missing. |
+| [RajVerma97/stock-glimpse](https://github.com/RajVerma97/stock-glimpse) | 2 | [#1](https://github.com/RajVerma97/stock-glimpse/pull/1) | Project setup change. |
+| [oizo-world/oizo](https://github.com/oizo-world/oizo) | 2 | [#382](https://github.com/oizo-world/oizo/pull/382) | Added the "About us" page. |
+
+**Total:** 11 merged pull requests · 2 in repositories with 1,000+ stars · 39k+ stars on repositories with merged work.
 
 <details>
   <summary><strong>What I look for in an open-source change</strong></summary>
