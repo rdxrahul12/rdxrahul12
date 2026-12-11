@@ -20,12 +20,12 @@
 | --- | ---: | --- | --- |
 | [nextcloud/server](https://github.com/nextcloud/server) | 37.8k | [#67462](https://github.com/nextcloud/server/pull/67462) | Sharing avatar URLs now encode the user id, so ids with special characters load the right avatar. |
 | [reticlehq/reticle](https://github.com/reticlehq/reticle) | 1.4k | [#2591](https://github.com/reticlehq/reticle/pull/2591) | A pinned dev-script port now outranks a lone unrelated listener. |
-| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 68 | [#424](https://github.com/corvus-gateway/corvus/pull/424) | Added tested sorting to the users table, with stable handling for missing values. |
-| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 68 | [#423](https://github.com/corvus-gateway/corvus/pull/423) | Added unit tests for `mapServerErrors`. |
-| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 68 | [#420](https://github.com/corvus-gateway/corvus/pull/420) | Extracted formatter helpers and added unit tests for them. |
-| [OysteinAmundsen/toolbox](https://github.com/OysteinAmundsen/toolbox) | 55 | [#907](https://github.com/OysteinAmundsen/toolbox/pull/907) | Removed stale `useGridEvent` references from the docs. |
-| [lloydrichards/stack-effect](https://github.com/lloydrichards/stack-effect) | 40 | [#510](https://github.com/lloydrichards/stack-effect/pull/510) | Removed an unreachable abort retry and an unused alias in the CLI. |
-| [nyvexis1/temporize](https://github.com/nyvexis1/temporize) | 20 | [#20](https://github.com/nyvexis1/temporize/pull/20) | Added React hook tests for animation-frame throttling, callback updates, and unmount cleanup. |
+| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 163 | [#424](https://github.com/corvus-gateway/corvus/pull/424) | Added tested sorting to the users table, with stable handling for missing values. |
+| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 163 | [#423](https://github.com/corvus-gateway/corvus/pull/423) | Added unit tests for `mapServerErrors`. |
+| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 163 | [#420](https://github.com/corvus-gateway/corvus/pull/420) | Extracted formatter helpers and added unit tests for them. |
+| [OysteinAmundsen/toolbox](https://github.com/OysteinAmundsen/toolbox) | 56 | [#907](https://github.com/OysteinAmundsen/toolbox/pull/907) | Removed stale `useGridEvent` references from the docs. |
+| [lloydrichards/stack-effect](https://github.com/lloydrichards/stack-effect) | 43 | [#510](https://github.com/lloydrichards/stack-effect/pull/510) | Removed an unreachable abort retry and an unused alias in the CLI. |
+| [nyvexis1/temporize](https://github.com/nyvexis1/temporize) | 21 | [#20](https://github.com/nyvexis1/temporize/pull/20) | Added React hook tests for animation-frame throttling, callback updates, and unmount cleanup. |
 | [ashlesh-t/cognirepo](https://github.com/ashlesh-t/cognirepo) | 17 | [#321](https://github.com/ashlesh-t/cognirepo/pull/321) | Made the metrics command fail clearly when its optional Prometheus dependency is missing. |
 
 **Total:** 9 merged pull requests · 2 in repositories with 1,000+ stars · 39k+ stars on repositories with merged work.
