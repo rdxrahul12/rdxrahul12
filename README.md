@@ -95,7 +95,7 @@ A free, open-source, self-hosted alternative to NodeShift. Masks personal data b
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rdxrahul12&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rdxrahul12&theme=default" alt="Contribution activity graph" width="100%" />
 </p>
 
 <p align="center">
