@@ -8,12 +8,12 @@
 </p>
 
 <p align="center">
-  <strong>Software engineer · Agentic AI · Open source</strong><br/>
+  <strong>AI engineer · Agentic AI · Open source</strong><br/>
   I build dependable software—and agent workflows with the checks, boundaries, and human judgment that make them useful.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=460&lines=Software+Engineer;Agentic+AI;Open+Source;Building+private+AI+platforms" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&speed=60&center=true&vCenter=true&width=520&color=58A6FF&lines=AI+Engineer;Agentic+AI+Systems;Open+Source+Contributor;Private+AI+Platforms;Reliable+AI+in+Production" alt="Typing SVG" />
 </p>
 
 ## Open-source work
@@ -96,6 +96,10 @@ A free, open-source, self-hosted alternative to NodeShift. Masks personal data b
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=rdxrahul12&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub account statistics" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rdxrahul12&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most used languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rdxrahul12/rdxrahul12/output/github-snake.svg" alt="Contribution snake" width="100%" />
 </p>
 
 <p align="center">
