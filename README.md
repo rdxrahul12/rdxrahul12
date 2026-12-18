@@ -12,6 +12,10 @@
   I build dependable software—and agent workflows with the checks, boundaries, and human judgment that make them useful.
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=460&lines=Software+Engineer;Agentic+AI;Open+Source;Building+private+AI+platforms" alt="Typing SVG" />
+</p>
+
 ## Open-source work
 
 **Merged pull requests only.** Pending and open work is not listed here. The star count is the current count of the repository.
@@ -95,7 +99,11 @@ A free, open-source, self-hosted alternative to NodeShift. Masks personal data b
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rdxrahul12&theme=default" alt="Contribution activity graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rdxrahul12&theme=default&animation=stagger" alt="Contribution activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=twinkling" width="100%" alt="Footer wave" />
 </p>
 
 <p align="center">
