@@ -48,6 +48,17 @@ Built **WorkflowAutomationPilot**, an internal AI assistant that turns process d
 - Combined deterministic validation and automated code-review pipelines with human approval gates.
 - Packaged and deployed the workflow as an internal developer tool.
 
+## Projects
+
+### [OpenNodeShift](https://github.com/rdxrahul12/OpenNodeShift) — private AI platform for regulated teams
+
+A free, open-source, self-hosted alternative to NodeShift. Masks personal data before any AI model sees it, enforces an AI policy on every prompt, audits everything, and runs anywhere — including fully air-gapped. Exposes an OpenAI-compatible API so teams can bring their own model or key.
+
+- **What it does:** detect → mask → answer → restore (fail-closed), security guardrails, multi-model gateway (OpenAI / Anthropic / Google), knowledge base with citations, MCP / OpenAPI / native connectors with human approvals, agents on schedule / webhook / event, a meeting assistant (transcribe, summarise, action items, search), and Telegram / Slack / Teams bots.
+- **Stack:** Python 3.12 stdlib-first gateway, detection and guardrails services; web chat and meetings pages; Docker Compose, Helm chart, air-gap bundle script, CycloneDX SBOM.
+- **Status:** v0.1.0 MVP core + Phase 3 + Phase 4 (meetings, bots, hardening). 148 tests (141 pass locally; 7 Postgres tests skip without a database). AGPL-3.0.
+- **Verified:** Docker Compose stack and live Postgres 16; Helm chart on a kind cluster; air-gap bundle loads and runs offline.
+
 ## How I think about AI systems
 
 | Layer | Engineering focus |
