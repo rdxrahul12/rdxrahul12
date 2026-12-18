@@ -52,6 +52,8 @@ Built **WorkflowAutomationPilot**, an internal AI assistant that turns process d
 
 ### [OpenNodeShift](https://github.com/rdxrahul12/OpenNodeShift) — private AI platform for regulated teams
 
+[![Stars](https://img.shields.io/github/stars/rdxrahul12/OpenNodeShift?style=flat)](https://github.com/rdxrahul12/OpenNodeShift/stargazers)
+
 A free, open-source, self-hosted alternative to NodeShift. Masks personal data before any AI model sees it, enforces an AI policy on every prompt, audits everything, and runs anywhere — including fully air-gapped. Exposes an OpenAI-compatible API so teams can bring their own model or key.
 
 - **What it does:** detect → mask → answer → restore (fail-closed), security guardrails, multi-model gateway (OpenAI / Anthropic / Google), knowledge base with citations, MCP / OpenAPI / native connectors with human approvals, agents on schedule / webhook / event, a meeting assistant (transcribe, summarise, action items, search), and Telegram / Slack / Teams bots.
