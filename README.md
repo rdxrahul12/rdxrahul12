@@ -22,17 +22,29 @@
 
 | Repository | Stars | Merged PR | What landed |
 | --- | ---: | --- | --- |
-| [nextcloud/server](https://github.com/nextcloud/server) | 37.8k | [#67462](https://github.com/nextcloud/server/pull/67462) | Sharing avatar URLs now encode the user id, so ids with special characters load the right avatar. |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 113.9k | [#1691](https://github.com/tt-a1i/archify/pull/1691) | Story tests now wait for the seeked video frame to decode before sampling. |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 113.9k | [#1690](https://github.com/tt-a1i/archify/pull/1690) | Code-analysis tests now wait for the settled task copy and download. |
+| [nextcloud/server](https://github.com/nextcloud/server) | 38.0k | [#67462](https://github.com/nextcloud/server/pull/67462) | Sharing avatar URLs now encode the user id, so ids with special characters load the right avatar. |
+| [resend/react-email](https://github.com/resend/react-email) | 20.1k | [#3989](https://github.com/resend/react-email/pull/3989) | `email export` no longer deletes the templates folder when `--outDir` differs only by case on Windows/macOS; paths are compared case-insensitively. |
+| [pdm-project/pdm](https://github.com/pdm-project/pdm) | 8.8k | [#4063](https://github.com/pdm-project/pdm/pull/4063) | `split_pyspec` now handles empty environment markers. |
+| [chaijs/chai](https://github.com/chaijs/chai) | 8.3k | [#1931](https://github.com/chaijs/chai/pull/1931) | `chai.use()` now tracks plugins with a `WeakSet`, so installed plugins can be garbage-collected. |
+| [chaijs/chai](https://github.com/chaijs/chai) | 8.3k | [#1926](https://github.com/chaijs/chai/pull/1926) | Change, increase and decrease assertions now accept Symbol property keys. |
+| [jrnl-org/jrnl](https://github.com/jrnl-org/jrnl) | 7.4k | [#2158](https://github.com/jrnl-org/jrnl/pull/2158) | Added a CodeRunner section to the external editors docs. |
+| [aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) | 3.3k | [#8940](https://github.com/aws-powertools/powertools-lambda-python/pull/8940) | Clarified that a child Logger without a parent uses the root log level. |
+| [pygments/pygments](https://github.com/pygments/pygments) | 2.2k | [#3606](https://github.com/pygments/pygments/pull/3606) | Bash, Fish and Tcsh here-documents now end only at a delimiter line. |
 | [reticlehq/reticle](https://github.com/reticlehq/reticle) | 1.4k | [#2591](https://github.com/reticlehq/reticle/pull/2591) | A pinned dev-script port now outranks a lone unrelated listener. |
-| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 163 | [#424](https://github.com/corvus-gateway/corvus/pull/424) | Added tested sorting to the users table, with stable handling for missing values. |
-| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 163 | [#423](https://github.com/corvus-gateway/corvus/pull/423) | Added unit tests for `mapServerErrors`. |
-| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 163 | [#420](https://github.com/corvus-gateway/corvus/pull/420) | Extracted formatter helpers and added unit tests for them. |
-| [OysteinAmundsen/toolbox](https://github.com/OysteinAmundsen/toolbox) | 56 | [#907](https://github.com/OysteinAmundsen/toolbox/pull/907) | Removed stale `useGridEvent` references from the docs. |
+| [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | 1.0k | [#13040](https://github.com/ChurchCRM/CRM/pull/13040) | Finance import now refuses a malformed fund choice. |
+| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 426 | [#424](https://github.com/corvus-gateway/corvus/pull/424) | Added tested sorting to the users table, with stable handling for missing values. |
+| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 426 | [#423](https://github.com/corvus-gateway/corvus/pull/423) | Added unit tests for `mapServerErrors`. |
+| [corvus-gateway/corvus](https://github.com/corvus-gateway/corvus) | 426 | [#420](https://github.com/corvus-gateway/corvus/pull/420) | Extracted formatter helpers and added unit tests for them. |
+| [OysteinAmundsen/toolbox](https://github.com/OysteinAmundsen/toolbox) | 62 | [#907](https://github.com/OysteinAmundsen/toolbox/pull/907) | Removed stale `useGridEvent` references from the docs. |
 | [lloydrichards/stack-effect](https://github.com/lloydrichards/stack-effect) | 43 | [#510](https://github.com/lloydrichards/stack-effect/pull/510) | Removed an unreachable abort retry and an unused alias in the CLI. |
 | [nyvexis1/temporize](https://github.com/nyvexis1/temporize) | 21 | [#20](https://github.com/nyvexis1/temporize/pull/20) | Added React hook tests for animation-frame throttling, callback updates, and unmount cleanup. |
 | [ashlesh-t/cognirepo](https://github.com/ashlesh-t/cognirepo) | 17 | [#321](https://github.com/ashlesh-t/cognirepo/pull/321) | Made the metrics command fail clearly when its optional Prometheus dependency is missing. |
+| [himanshumaurya2329/LandRecords_Blockchain_PBL](https://github.com/himanshumaurya2329/LandRecords_Blockchain_PBL) | 0 | [#7](https://github.com/himanshumaurya2329/LandRecords_Blockchain_PBL/pull/7) | Added local Laya review flows and polished DigiLocker actions. |
+| [himanshumaurya2329/LandRecords_Blockchain_PBL](https://github.com/himanshumaurya2329/LandRecords_Blockchain_PBL) | 0 | [#6](https://github.com/himanshumaurya2329/LandRecords_Blockchain_PBL/pull/6) | Refactored the project UI and documentation. |
 
-**Total:** 9 merged pull requests · 2 in repositories with 1,000+ stars · 39k+ stars on repositories with merged work.
+**Total:** 21 merged pull requests · 12 in repositories with 1,000+ stars · 205k+ stars on repositories with merged work.
 
 <details>
   <summary><strong>What I look for in an open-source change</strong></summary>
