@@ -49,10 +49,8 @@
 | [nyvexis1/temporize](https://github.com/nyvexis1/temporize) | 21 | [#20](https://github.com/nyvexis1/temporize/pull/20) | Added React hook tests for animation-frame throttling, callback updates, and unmount cleanup. |
 | [ashlesh-t/cognirepo](https://github.com/ashlesh-t/cognirepo) | 17 | [#321](https://github.com/ashlesh-t/cognirepo/pull/321) | Made the metrics command fail clearly when its optional Prometheus dependency is missing. |
 | [oizo-world/oizo](https://github.com/oizo-world/oizo) | 2 | [#382](https://github.com/oizo-world/oizo/pull/382) | Added an About Us page with routing and a footer link. |
-| [himanshumaurya2329/LandRecords_Blockchain_PBL](https://github.com/himanshumaurya2329/LandRecords_Blockchain_PBL) | 0 | [#7](https://github.com/himanshumaurya2329/LandRecords_Blockchain_PBL/pull/7) | Added local Laya review flows and polished DigiLocker actions. |
-| [himanshumaurya2329/LandRecords_Blockchain_PBL](https://github.com/himanshumaurya2329/LandRecords_Blockchain_PBL) | 0 | [#6](https://github.com/himanshumaurya2329/LandRecords_Blockchain_PBL/pull/6) | Refactored the project UI and documentation. |
 
-**Total:** 29 merged pull requests · 19 in repositories with 1,000+ stars · 366k+ stars on repositories with merged work.
+**Total:** 27 merged pull requests · 19 in repositories with 1,000+ stars · 366k+ stars on repositories with merged work.
 
 <details>
   <summary><strong>What I look for in an open-source change</strong></summary>
