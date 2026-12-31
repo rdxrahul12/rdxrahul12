@@ -20,7 +20,7 @@
 
 **Merged pull requests only.** Pending and open work is not listed here. The star count is the current count of the repository.
 
-<!-- Do not add oizo or Himanshu Maurya blockchain PRs to this list. -->
+<!-- Do not add oizo, Himanshu Maurya blockchain or Rajneesh Verma (RajVerma97) stock-glimpse PRs to this list. -->
 
 | Repository | Stars | Merged PR | What landed |
 | --- | ---: | --- | --- |
@@ -51,9 +51,8 @@
 | [lloydrichards/stack-effect](https://github.com/lloydrichards/stack-effect) | 43 | [#510](https://github.com/lloydrichards/stack-effect/pull/510) | Removed an unreachable abort retry and an unused alias in the CLI. |
 | [nyvexis1/temporize](https://github.com/nyvexis1/temporize) | 21 | [#20](https://github.com/nyvexis1/temporize/pull/20) | Added React hook tests for animation-frame throttling, callback updates, and unmount cleanup. |
 | [ashlesh-t/cognirepo](https://github.com/ashlesh-t/cognirepo) | 17 | [#321](https://github.com/ashlesh-t/cognirepo/pull/321) | Made the metrics command fail clearly when its optional Prometheus dependency is missing. |
-| [RajVerma97/stock-glimpse](https://github.com/RajVerma97/stock-glimpse) | 2 | [#1](https://github.com/RajVerma97/stock-glimpse/pull/1) | Added a heading to the index page. |
 
-**Total:** 28 merged pull requests · 20 in repositories with 1,000+ stars · 367k+ stars on repositories with merged work.
+**Total:** 27 merged pull requests · 20 in repositories with 1,000+ stars · 367k+ stars on repositories with merged work.
 
 <details>
   <summary><strong>What I look for in an open-source change</strong></summary>
